@@ -4,7 +4,7 @@ import os, json, random, string, base64
 
 TG_TOKEN = os.environ['TELEGRAM_TOKEN']
 GH_TOKEN = os.environ['GITHUB_TOKEN']
-REPO_NAME = "username/shortener-repo"
+REPO_NAME = "telebot000/linkshort-bot"
 FILE_PATH = "links.json"
 
 gh = Github(GH_TOKEN)
